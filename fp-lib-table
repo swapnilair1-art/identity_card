@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Library") (type "KiCad") (uri "/home/swarch/kicad/buisness_card/Library.pretty") (options "") (descr ""))
+	(lib (name "library2") (type "KiCad") (uri "/home/swarch/kicad/buisness_card/library/ST25DV04KC.pretty/") (options "") (descr ""))
+)

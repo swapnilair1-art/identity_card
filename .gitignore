@@ -1,0 +1,12 @@
+# KiCad temporary files
+*.kicad_prl
+*.lck
+*.bak
+
+# Recovery backups
+.history/
+_restore_backup_*/
+
+# Editor files
+*~
+.DS_Store

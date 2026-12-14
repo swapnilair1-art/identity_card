@@ -1,0 +1,3 @@
+Updated 100nF from (C1) to (C1)1.
+Updated 10uF from (C2) to (C2)1.
+Annotation complete.
