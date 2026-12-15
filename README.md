@@ -259,13 +259,10 @@ L=(2π⋅13.56×106)2⋅28.5×10−121​≈4.8 μH
     Measure V_EH at TP2 under NFC field; compute energy budget.
 
     Select low-power MCU based on measured budget; write Rust no_std firmware (I²C to tag, mailbox/GPO interrupt, optional harvesting power path).
+the pcb:
+<img width="919" height="600" alt="image" src="https://github.com/user-attachments/assets/3b755ede-0c7f-4583-beef-6423a454d408" />
+the schematic:
+<img width="1168" height="789" alt="image" src="https://github.com/user-attachments/assets/3365a261-578f-4699-b0fb-eb8c2bf2bab0" />
+the design:
+<img width="912" height="607" alt="image" src="https://github.com/user-attachments/assets/c897b13f-1cc6-45f0-aebd-585d3995b55a" />
 
-12. Appendix: Submission Checklist (Phantom / YSWS)
-
-    Save .kicad_pro, .kicad_sch, .kicad_pcb; embed/retain custom coil footprint.
-
-    Export Schematic PDF.
-
-    README: project overview, DRC screenshot (0 errors), BOM/package notes (SO-8, 0603, 2.54 mm header, DNP C3).
-
-    Push clean repo (no backups/zips inside); submit PR per program instructions.
