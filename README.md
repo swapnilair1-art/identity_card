@@ -103,7 +103,7 @@ Pin	Signal	Function
 f=12πLC
 f=2πLC
 ​1​
-
+(atp my brain gurts wrtng all these..i had to learn writing read for like two days i am gonna cry ughhhh)
 With f=13.56 MHzf=13.56 MHz and Cint=28.5 pFCint​=28.5 pF:
 L=1(2π⋅13.56×106)2⋅28.5×10−12≈4.8 μH
 L=(2π⋅13.56×106)2⋅28.5×10−121​≈4.8 μH
@@ -245,7 +245,7 @@ L=(2π⋅13.56×106)2⋅28.5×10−121​≈4.8 μH
     Open-drain GPO/pull-ups: required for correct logic levels.
 
     B.Cu underpass via: only physical way out of a spiral coil without shorting turns.
-
+(just a bit now)
 11. What's Next (Post-Fabrication & Firmware)
 
     Order PCB + parts (SO-8 ST25DV04KC-IE6S3, 0603 passives, 2.54 mm header).
