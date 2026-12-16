@@ -4,11 +4,11 @@ It is an identity card with NFC(Near Field Communication) technoogy.The IC used 
 
 Toolchain: KiCad 10
 Part: STMicroelectronics ST25DV04KC-IE6S3 (SO-8)
-Status: Schematic complete, PCB routed, ERC 0 errors, DRC 0 errors / 0 warnings / 0 unrouted nets
-1. Project Overview
+Status: Schematic complete, PCB routed, ERC 0 errors, DRC 0 errors / 0 warnings / 0 unrouted net
+Project Overview:----->
 
-A battery-free NFC digital business card built from scratch: custom PCB, custom 13.56 MHz antenna coil, ST25DV04KC dynamic NFC/RFID tag IC, and investigation into RF energy harvesting to potentially power a separate Rust-programmed MCU. The passive NFC business-card function must work without any MCU: a smartphone generates a 13.56 MHz field, the card's antenna receives energy via inductive coupling, and the ST25DV04KC exposes NDEF data from EEPROM (ISO/IEC 15693, NFC Forum Type 5).
-2. Architecture
+A battery-free NFC digital business card built from scratch: custom PCB, ST25DV04KC dynamic NFC/RFID tag IC, and investigation into RF energy harvesting to potentially power a separate Rust-programmed MCU. The passive NFC business-card function must work without any MCU: a smartphone generates a 13.56 MHz field, the card's antenna receives energy via inductive coupling, and the ST25DV04KC exposes NDEF data from EEPROM (ISO/IEC 15693, NFC Forum Type 5).
+Architecture------->
 
 Four functional sections:
 
