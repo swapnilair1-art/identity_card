@@ -9,7 +9,7 @@
         <a href="YOUR_DOWNLOADS_URL"><img src="https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square" alt="Downloads"></a>
     </p>
     <p style="margin-top: -12px">
-        <a href="https://google.com">Documentation</a> · <a href="https://google.com">Live Demo</a> · <a "https://github.com/swapnilair1-art/identity_card/issues">Report Bug</a>n    </p>
+       </a> · <a "https://github.com/swapnilair1-art/identity_card/issues">Report Bug</a>    </p>
 </div>
 
 ## About 
@@ -58,7 +58,6 @@ YOUR_UPLOAD_COMMAND
 ``` 
  
 ## Screenshot 
-_Display a few screenshot of you **working project**._ 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img src="images/2026-12-24_21-18_1.png" style="height: 20vw; width: 32vw;" /> 
 <img src="images/2026-12-24_21-18_2.png" style="height: 20vw; width: 32vw;" /> 
@@ -67,5 +66,5 @@ _Display a few screenshot of you **working project**._
 <div>
  
 ## License 
-This is free software: you can redistribute it and/or modify it under the terms of the **"some"-clause** License. A copy of this license is provided in `https://github.com/swapnilair1-art/identity_card/blob/main/LICENSE`. 
+This is free software: you can redistribute it and/or modify it under the terms of the **Apache License 2.0** License. A copy of this license is provided in `https://github.com/swapnilair1-art/identity_card/blob/main/LICENSE`. 
  
