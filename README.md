@@ -62,8 +62,8 @@ _Display a few screenshot of you **working project**._
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img src="images/2026-12-24_21-18_1.png" style="height: 20vw; width: 32vw;" /> 
 <img src="images/2026-12-24_21-18_2.png" style="height: 20vw; width: 32vw;" /> 
-<img src="images/2026-12-24_21-23" style="height: 20vw; width: 32vw;" /> 
-<img src="images/2026-12-24_21-23_1" style="height: 20vw; width: 32vw;" /> 
+<img src="images/2026-12-24_21-23.png" style="height: 20vw; width: 32vw;" /> 
+<img src="images/2026-12-24_21-23_1.png" style="height: 20vw; width: 32vw;" /> 
 <div>
  
 ## License 
