@@ -2,14 +2,11 @@
  
 <div align="center">
     <i style="color: #000000aa; margin-bottom: 24px">An NFC Digital personal smart card.</i>
-    <p>
-        <a href="YOUR_VERSION_URL"><img src="https://img.shields.io/badge/version-0.0.1-blue?style=flat-square" alt="Version"></a>
-        <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/license-LICENSE-green?style=flat-square" alt="License"></a>
-        <a href="YOUR_BUILD_URL"><img src="https://img.shields.io/badge/build-passing-brightgreen?style=flat-square" alt="Build Status"></a>
-        <a href="YOUR_DOWNLOADS_URL"><img src="https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square" alt="Downloads"></a>
+    <p></p>
+        <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/license-LICENSE-green?style=flat-square" alt="License"></a> 
     </p>
     <p style="margin-top: -12px">
-        <a href="https://google.com">Documentation</a> · <a href="https://google.com">Live Demo</a> · <a "https://github.com/swapnilair1-art/identity_card/issues">Report Bug</a>n    </p>
+       </a> · <a "https://github.com/swapnilair1-art/identity_card/issues">Report Bug</a>    </p>
 </div>
 
 ## About 
@@ -51,14 +48,10 @@ Connect the components according to the provided circuit diagram.
 1. Connect the hardware components. 
 2. Install the required libraries and dependencies. 
 3. Configure the pins and hardware settings. 
-4. Upload the firmware to the target board. 
- 
-```bash 
-YOUR_UPLOAD_COMMAND 
-``` 
+
+
  
 ## Screenshot 
-_Display a few screenshot of you **working project**._ 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img src="images/2026-12-24_21-18_1.png" style="height: 20vw; width: 32vw;" /> 
 <img src="images/2026-12-24_21-18_2.png" style="height: 20vw; width: 32vw;" /> 
@@ -67,5 +60,5 @@ _Display a few screenshot of you **working project**._
 <div>
  
 ## License 
-This is free software: you can redistribute it and/or modify it under the terms of the **"some"-clause** License. A copy of this license is provided in `https://github.com/swapnilair1-art/identity_card/blob/main/LICENSE`. 
+This is free software: you can redistribute it and/or modify it under the terms of the **Apache License 2.0** License. A copy of this license is provided in `https://github.com/swapnilair1-art/identity_card/blob/main/LICENSE`. 
  
