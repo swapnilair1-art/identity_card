@@ -42,7 +42,7 @@ Explore NDEF-based data exchange.
 ### Circuit Setup 
 Connect the components according to the provided circuit diagram. 
  
-![Circuit Diagram](images/2026-12-24_21-18.png) 
+![Circuit Diagram](images/1.png) 
  
 ### Installation 
 1. Connect the hardware components. 
@@ -53,12 +53,12 @@ Connect the components according to the provided circuit diagram.
  
 ## Screenshot 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
-<img src="1.png" style="height: 20vw; width: 32vw;" /> 
-<img src="2.png" style="height: 20vw; width: 32vw;" /> 
-<img src="3.png" style="height: 20vw; width: 32vw;" /> 
-<img src="4.png" style="height: 20vw; width: 32vw;" /> 
-  <img src="5.png" style="height: 20vw; width: 32vw;" /> 
- <img src="5.png" style="height: 20vw; width: 32vw;" /> 
+<img src="images/1.png" style="height: 20vw; width: 32vw;" /> 
+<img src="images/2.png" style="height: 20vw; width: 32vw;" /> 
+<img src="images/3.png" style="height: 20vw; width: 32vw;" /> 
+<img src="images/4.png" style="height: 20vw; width: 32vw;" /> 
+  <img src="images/5.png" style="height: 20vw; width: 32vw;" /> 
+ <img src="images/6.png" style="height: 20vw; width: 32vw;" /> 
 <div>
  
 ## License 
