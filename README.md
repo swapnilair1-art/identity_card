@@ -53,10 +53,12 @@ Connect the components according to the provided circuit diagram.
  
 ## Screenshot 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
-<img src="images/2026-12-24_21-18_1.png" style="height: 20vw; width: 32vw;" /> 
-<img src="images/2026-12-24_21-18_2.png" style="height: 20vw; width: 32vw;" /> 
-<img src="images/2026-12-24_21-23.png" style="height: 20vw; width: 32vw;" /> 
-<img src="images/2026-12-24_21-23_1.png" style="height: 20vw; width: 32vw;" /> 
+<img src="1.png" style="height: 20vw; width: 32vw;" /> 
+<img src="2.png" style="height: 20vw; width: 32vw;" /> 
+<img src="3.png" style="height: 20vw; width: 32vw;" /> 
+<img src="4.png" style="height: 20vw; width: 32vw;" /> 
+  <img src="5.png" style="height: 20vw; width: 32vw;" /> 
+ <img src="5.png" style="height: 20vw; width: 32vw;" /> 
 <div>
  
 ## License 
